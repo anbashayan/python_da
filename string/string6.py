@@ -1,4 +1,4 @@
-#Removes extra spaces
+##Removes extra spaces
 
 dirty_Text= "        human             "
 clean_text = dirty_Text.strip()
